@@ -1,11 +1,280 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Task Recovery</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoilaBin | Smart Eco-Friendly Waste Solution</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background-color: #0f172a;
+      color: #fff;
+      padding: 15px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #38bdf8;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #38bdf8;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 650px;
+      margin: 0 auto 30px;
+      color: #cbd5e1;
+    }
+
+    .btn {
+      background-color: #38bdf8;
+      color: #0f172a;
+      padding: 12px 28px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #0284c7;
+      color: #fff;
+    }
+
+    /* Features Section */
+    .section {
+      padding: 70px 8%;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #0f172a;
+    }
+
+    .section-subtitle {
+      color: #64748b;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 30px 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #0284c7;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    /* Contact / Feedback Form */
+    .contact-box {
+      max-width: 550px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 35px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      text-align: left;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #0284c7;
+    }
+
+    #formStatus {
+      margin-top: 15px;
+      font-weight: 600;
+      color: #16a34a;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0f172a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
 </head>
 <body>
- <h1>remove recover restore</h1>    
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">VoilaBin</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero" id="home">
+    <h1>Smart, Touchless &amp; Zero-Bag Waste Management</h1>
+    <p>Upgrade your space with sensor-activated hygiene and eco-thermal waste reduction technology designed for a cleaner tomorrow.</p>
+    <a href="#features" class="btn">Explore Features</a>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section" id="features">
+    <h2>Key Features</h2>
+    <p class="section-subtitle">Engineered for hygiene, convenience, and sustainability</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Touchless Sensor</h3>
+        <p>Infrared motion detection opens the lid automatically with a simple wave, keeping germs away.</p>
+      </div>
+      <div class="card">
+        <h3>Eco-Thermal Reduction</h3>
+        <p>Safely reduces paper waste into sterile, minimal ash—cutting plastic trash bag usage dramatically.</p>
+      </div>
+      <div class="card">
+        <h3>Odor-Lock System</h3>
+        <p>Built-in sealed chamber and carbon filter keep your room fresh and odor-free all day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about" style="background-color: #e2e8f0;">
+    <h2>Why VoilaBin?</h2>
+    <p class="section-subtitle" style="max-width: 700px; margin: 0 auto;">
+      Traditional bins rely on single-use plastic liners and spread bacteria through contact. VoilaBin combines smart IoT sensing with sustainable waste processing to create a modern, low-maintenance solution for homes and campuses.
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <h2>Get In Touch</h2>
+    <p class="section-subtitle">Have questions or want a demo? Send us a message.</p>
+    <div class="contact-box">
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+      </form>
+      <p id="formStatus"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 VoilaBin Project. Built with HTML, CSS &amp; JavaScript.
+  </footer>
+
+  <!-- Interactive Script -->
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const userName = document.getElementById("name").value;
+      document.getElementById("formStatus").textContent = "Thank you, " + userName + "! Your message has been received.";
+      this.reset();
+    });
+  </script>
+
 </body>
 </html>
